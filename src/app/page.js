@@ -592,7 +592,7 @@ export default function Home() {
 
         <div className="border-t border-white/10">
           <div className="mx-auto flex max-w-7xl flex-col justify-between gap-3 px-6 py-6 text-xs text-gray-500 sm:flex-row lg:px-8">
-            <p>© {new Date().getFullYear()} EV Garage. All Rights Reserved.</p>
+            <p>© {2027} EV Garage. All Rights Reserved.</p>
             <p>Powered By Electric Mobility.</p>
           </div>
         </div>
